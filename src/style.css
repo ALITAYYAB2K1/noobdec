@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #020617;
+  --color-slate-deep: #0f172a;
+  --color-tungsten: #1e293b;
+  --color-tungsten-light: #334155;
+  --color-steel: #475569;
+  --color-graphite: #64748b;
+
+  --font-family-heading: "Inter", system-ui, -apple-system, sans-serif;
+  --font-family-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-family-mono: "JetBrains Mono", "Fira Code", monospace;
+
+  --keyframe-fade-in-up: fade-in-up;
+  --keyframe-scale-in: scale-in;
+
+  --animation-fade-in-up: fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animation-scale-in: scale-in 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fade-in-up {
+  0% {
+    opacity: 0;
+    transform: translateY(32px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scale-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
